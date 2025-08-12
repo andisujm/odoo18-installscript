@@ -40,7 +40,7 @@ Este script foi criado com base nos seguintes tutoriais verificados:
 
 ```bash
 # 1. Baixar o script
-wget https://raw.githubusercontent.com/seu-repo/install_odoo18_ubuntu24_FINAL.sh
+
 
 # 2. Editar configurações (opcional)
 nano install_odoo18_ubuntu24_FINAL.sh
@@ -264,3 +264,4 @@ sudo -u odoo18 bash -c "source /opt/odoo18/odoo18-venv/bin/activate && python -c
 - ✅ Debian 12 (compatível com ajustes menores)
 
 Este script representa a **versão mais completa e confiável** para instalação do Odoo 18! 🎉 
+
